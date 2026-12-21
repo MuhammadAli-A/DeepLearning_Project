@@ -119,7 +119,7 @@ The checks cover health, valid and invalid inputs, truncation, threshold boundar
 
 We used the [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) by Tiago Almeida and José María Gómez Hidalgo, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Case and whitespace normalization removed 415 repeats from 5,574 messages. A stratified split with seed 42 assigned 3,611 messages to training, 774 to validation and 774 to testing.
 
-The historical English dataset contains similar message templates. One synthetic spelling edit cannot represent modern scams or multilingual traffic. The application has no authentication. Keep it on localhost and use synthetic messages for demonstrations.
+The historical English dataset contains similar message templates. One synthetic spelling edit cannot represent modern scams or multilingual traffic.
 
 ## Project
 

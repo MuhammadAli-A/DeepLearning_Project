@@ -1,0 +1,16 @@
+.venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*.log
+.env*
+*.zip
+results/*.pt
+results/train*.json
+results/test*.json
+results/val*.json
+Report.html
+.vscode/
+.idea/
+.DS_Store

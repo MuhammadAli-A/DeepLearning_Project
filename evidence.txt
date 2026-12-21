@@ -1,0 +1,14 @@
+2026-12-21T13:33:46.910703+00:00
+PASS API ready
+PASS HTTP 200 and direct match {"score": 0.06923694163560867, "decision": "ham", "truncated": false, "model": "E6"}
+PASS HTTP 200 and direct match {"score": 0.999573290348053, "decision": "spam", "truncated": false, "model": "E6"}
+PASS HTTP 200 and direct match {"score": 0.019544009119272232, "decision": "ham", "truncated": true, "model": "E6"}
+PASS HTTP 422 2 payload characters
+PASS HTTP 422 12 payload characters
+PASS HTTP 422 14 payload characters
+PASS HTTP 422 2013 payload characters
+PASS HTTP 422 13 payload characters
+PASS decision boundaries 0.1 0.95
+PASS missing artifact
+PASS Streamlit health and form submission through live API
+PASS isolated API startup rejects absent checkpoint

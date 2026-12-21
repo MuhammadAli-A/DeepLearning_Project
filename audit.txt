@@ -1,0 +1,17 @@
+Cross-split exact matches including all candidate noisy copies [0, 0, 0]
+Rebuilt raw audit, split manifests and augmentation. Added ham/spam 1556 206
+E1 PASS config, checkpoint, validation loss and both F1 scores 0.8821
+E1 PASS validation policy, clean/noisy reports and matrices
+E2 PASS config, checkpoint, validation loss and both F1 scores 0.75253
+E2 PASS validation policy, clean/noisy reports and matrices
+E3 PASS config, checkpoint, validation loss and both F1 scores 0.87981
+E4 PASS config, checkpoint, validation loss and both F1 scores 0.88271
+E5 PASS config, checkpoint, validation loss and both F1 scores 0.83416
+E6 PASS config, checkpoint, validation loss and both F1 scores 0.90183
+E6 PASS validation policy, clean/noisy reports and matrices
+E7 PASS config, checkpoint, validation loss and both F1 scores 0.89928
+E8 PASS config, checkpoint, validation loss and both F1 scores 0.88598
+E9 PASS config, checkpoint, validation loss and both F1 scores 0.90096
+E10 PASS config, checkpoint, validation loss and both F1 scores 0.78549
+E11 PASS config, checkpoint, validation loss and both F1 scores 0.75253
+PASS deployed bundle matches validation winner E6

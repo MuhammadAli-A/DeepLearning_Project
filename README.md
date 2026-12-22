@@ -6,10 +6,6 @@ SpamShield classifies English text messages locally. A PyTorch model scores each
 
 [Quick start](#quick-start) · [REST API](#rest-api) · [Results](#results) · [Reproduce the experiments](#reproduce-the-experiments)
 
-| Legitimate message | Spam message |
-|:---:|:---:|
-| ![Meeting reminder classified as ham](docs/ham.png) | ![Prize offer classified as spam](docs/spam.png) |
-
 ## Quick start
 
 Tested on Windows with Python 3.15.2 (64-bit) and CPU inference. Run these commands in PowerShell.
